@@ -1,0 +1,13 @@
+{
+  "nodes":[
+    {"id":0,"x":0,"y":0,"z":0},
+    {"id":1,"x":1,"y":0,"z":0},
+    {"id":2,"x":0,"y":1,"z":0},
+    {"id":3,"x":0,"y":0,"z":1}
+  ],
+  "materials":[ {"id":"rock","E":1e10,"nu":0.25,"strength":5e7} ],
+  "elements":[ {"id":0,"nodes":[0,1,2,3],"material":"rock"} ],
+  "loads":[ {"nodeId":3,"fx":0,"fy":0,"fz":-10000} ],
+  "bcs":[ {"nodeId":0,"ux":true,"uy":true,"uz":true}, {"nodeId":1,"ux":true,"uy":true,"uz":true}, {"nodeId":2,"ux":true,"uy":true,"uz":true} ],
+  "environment": {"temperature":10,"humidity":0.0}
+}
